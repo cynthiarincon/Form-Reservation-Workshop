@@ -1,8 +1,9 @@
 * {padding: 0;
-    margin: 0;}
+    margin: 0;
+    border-radius: 10px;}
     
     
-body {background: black url(Images/background.jpg) top center no-repeat;
+main {background: black url(Images/background.jpg) top center no-repeat;
     display: flex;
     flex-direction: column;
     align-items: center;}
@@ -11,12 +12,15 @@ header {display: flex;
     align-items: center;
     margin-top: 40px;}
 
-div {
-    background-image: url(Images/transparent_white.png);}
+section {
+    background-image: url(Images/transparent_white.png);
+    border: none;
+    border-radius: 30px;}
 
 
 .first-box {
     border: 10px solid black;
+    border-radius: 30px;
     background-color: white;
     opacity: 80%;
     padding: 20px;
@@ -45,6 +49,7 @@ h1 {
     flex-direction: column;
     text-align: left;
     border: 10px solid white;
+    border-radius: 30px;
     padding: 40px 150px 20px 150px;
     max-width: 550px;}
     
@@ -65,7 +70,7 @@ input {
     font-size: 22px;
     padding: 5px;
     border: none;
-    margin: 0 0 10px;}
+    margin: 0 0 20px;}
     
 
 
@@ -75,7 +80,8 @@ input {
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-style: italic;
     cursor: pointer;
-    width: 300px;}
+    width: 300px;
+    border: none;}
 
 footer {
     color: white;
@@ -84,3 +90,6 @@ footer {
     font-size: 20px;
     text-align: center;
     margin: 40px;}
+
+
+/* DESKTOP VIEW */
