@@ -1,0 +1,86 @@
+* {padding: 0;
+    margin: 0;}
+    
+    
+body {background: black url(Images/background.jpg) top center no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;}
+
+header {display: flex;
+    align-items: center;
+    margin-top: 40px;}
+
+div {
+    background-image: url(Images/transparent_white.png);}
+
+
+.first-box {
+    border: 10px solid black;
+    background-color: white;
+    opacity: 80%;
+    padding: 20px;
+    margin: 27px;
+    text-align: center;
+    white-space: nowrap;}
+
+h1 {
+    font-weight: 301;
+    margin: 0 0 10px;
+    padding: 5px 0 10px;
+    font-family: "Helvetica Neue", Arial, Helvetica, sans-serif;
+    font-size: 40px; }
+
+.bienvenidos {
+    font-weight: lighter;
+    font-size: 20px;
+    text-align: center;
+    padding-bottom: 10px;
+    padding-left: 40px;
+    padding-right: 40px;
+    font-family: "Helvetica Neue", Arial, Helvetica, sans-serif;}
+
+.second-box form{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    border: 10px solid white;
+    padding: 40px 150px 20px 150px;
+    max-width: 550px;}
+    
+
+label {
+    background-color: rgb(52, 52, 52);
+    text-transform: uppercase;
+    font-size: 11px;
+    width: 290px;
+    font-weight: bold;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px}
+
+input {
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 22px;
+    padding: 5px;
+    border: none;
+    margin: 0 0 10px;}
+    
+
+
+.reserve {
+    background-color: rgb(151, 15, 15);
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    cursor: pointer;
+    width: 300px;}
+
+footer {
+    color: white;
+    font-family:  "Helvetica Neue", Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 20px;
+    text-align: center;
+    margin: 40px;}
